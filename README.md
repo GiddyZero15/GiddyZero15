@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou o Igor Lima Oliveira 👋
 
-<!--
-**GiddyZero15/GiddyZero15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** (3º período, Descomplica), de Goiânia (GO), buscando minha primeira oportunidade como **estagiário remoto em programação**.
 
-Here are some ideas to get you started:
+## O que estou estudando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **JavaScript** — meu foco atual, com plano de estudos diário
+- **HTML e CSS** — páginas e landing pages
+- **Java** — fundamentos vistos na faculdade
+- **Git e GitHub** — versionamento dos meus projetos
+- **UEFN / Verse** — criação de mapas e sistemas de jogo no Fortnite
+
+## Projetos
+
+- Bot de Discord em Python (discord.py + OpenAI), hospedado na Discloud
+- Exercícios e anotações de Java da faculdade
+- Mapa roguelike de Star Wars em desenvolvimento no UEFN
+
+## Objetivo
+
+Construir uma base sólida em programação, publicar projetos com consistência e conquistar um estágio remoto na área.
+
+📍 Goiânia, GO · 💻 Aberto a estágio remoto
